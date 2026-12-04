@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>StreamRepro</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Test 16.7.7 first (the version that failed), then 16.8.x. -->
+    <PackageReference Include="HotChocolate.AspNetCore" Version="16.7.7" />
+  </ItemGroup>
+
+</Project>
